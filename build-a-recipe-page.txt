@@ -1,0 +1,37 @@
+** start of index.html **
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Classic Chocolate Chip Cookies</title>
+</head>
+<body>
+
+  <h1>Classic Chocolate Chip Cookies</h1>
+  
+  <p>These cookies are soft, chewy, and the perfect treat for any occasion.</p>
+
+  <img src="https://cdn.freecodecamp.org/curriculum/labs/recipe.jpg" alt="A plate of freshly baked chocolate chip cookies.">
+
+  <h2>Ingredients</h2>
+  <ul>
+    <li>1 cup unsalted butter, softened</li>
+    <li>1 cup white sugar</li>
+    <li>2 cups all-purpose flour</li>
+    <li>1 cup semi-sweet chocolate chips</li>
+  </ul>
+
+  <h2>Instructions</h2>
+  <ol>
+    <li>Preheat your oven to 350 degrees Fahrenheit.</li>
+    <li>Cream together the butter and sugar in a large bowl.</li>
+    <li>Gradually mix in the flour until a dough forms.</li>
+    <li>Fold in the chocolate chips and bake for 10 minutes.</li>
+  </ol>
+
+</body>
+</html>
+
+** end of index.html **
+
